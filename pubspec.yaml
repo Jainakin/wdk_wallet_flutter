@@ -1,0 +1,15 @@
+name: wdk_wallet_flutter
+description: Base classes for the Wallet Development Kit (WDK). Foundation that every chain-specific wallet module extends.
+version: 1.0.0-beta.1
+repository: https://github.com/Jainakin/wdk_wallet_flutter
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  bip39: ^1.0.6
+  meta: ^1.15.0
+
+dev_dependencies:
+  test: ^1.25.0
+  very_good_analysis: ^6.0.0
